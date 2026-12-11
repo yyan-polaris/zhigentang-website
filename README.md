@@ -20,3 +20,4 @@
 - 图片都在 assets/ 文件夹。新增图片请先压缩（宽度不超过 1600px），并在 `<img>` 上写 width、height 和 `loading="lazy"`。
 - 新增页面后，请同时加入 sitemap.xml。
 - 修改后提交到 main 分支，一两分钟后网站自动更新。
+- 设计预览（Design preview）：`assets/design-preview.js` 在右下角提供 5 项界面优化的开关。正式域名上默认不显示、不生效；在网址后加 `?design=1` 即可开启（`?design=0` 关闭）。确定采用后，把对应的 CSS 规则移入页面样式，再删除这两个文件和各页面 `<head>` 里的 `<script>` 引用。
