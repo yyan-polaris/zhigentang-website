@@ -10,6 +10,7 @@
 | 课堂周报 Weekly Reports | weekly.html | en/weekly.html |
 | 知根堂少年行 Heritage Tours | beyond.html | en/beyond.html |
 | 教师团队 Teachers | teachers.html | en/teachers.html |
+| 资源 Resources | resources.html | en/resources.html |
 | AP 中文改版对比 AP Chinese | ap-chinese.html | en/ap-chinese.html |
 | 招生信息 Admissions | admissions.html | en/admissions.html |
 | 404 页面 | 404.html | |
